@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CriteriaLens.com — Clinical Trial Protocol &amp; Eligibility Intelligence</title>
+  <meta name="description" content="CriteriaLens.com builds open, evidence-cited clinical research intelligence tools for protocol benchmarking, eligibility comparison, and study design." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="#top">CriteriaLens<span>.com</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#product">Product</a>
+        <a href="#workflow">How It Works</a>
+        <a href="#technology">Technology</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Early-Stage Healthcare AI Venture · Public MVP</span>
+          <h1>Evidence-cited protocol intelligence for clinical research teams.</h1>
+          <p class="lead">
+            CriteriaLens.com helps clinical operations teams, medical writers, and biotech researchers
+            benchmark eligibility criteria, primary endpoints, and study designs across public
+            ClinicalTrials.gov studies in seconds — with direct NCT citations.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#product">Explore the MVP</a>
+            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Product preview summary">
+          <h3>What CriteriaLens Protocol Intelligence Does</h3>
+          <ul>
+            <li><strong>Live Registry Search:</strong> Query ClinicalTrials.gov v2 by condition, drug, phase, or status.</li>
+            <li><strong>Criteria Benchmarking:</strong> Compare inclusion and exclusion patterns with NCT citations.</li>
+            <li><strong>Endpoint Matrix:</strong> Review primary outcomes and enrollment medians across trials.</li>
+            <li><strong>Draft Gap Check:</strong> Compare a draft protocol snippet against live trial benchmarks.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="product" class="section">
+      <div class="container">
+        <h2>Product Capabilities</h2>
+        <p class="section-sub">Focused on one high-value clinical operations bottleneck, built transparently on public data.</p>
+        <div class="card-grid">
+          <article class="card">
+            <h3>1. Live Trial Benchmarking</h3>
+            <p>Pull structured protocol metadata, phases, enrollment counts, and sponsors directly from the ClinicalTrials.gov v2 API.</p>
+          </article>
+          <article class="card">
+            <h3>2. Eligibility Theme Matrix</h3>
+            <p>Automatically surface recurring criteria themes (renal, hepatic, cardiovascular, pregnancy, HbA1c, prior therapy) with trial coverage percentages.</p>
+          </article>
+          <article class="card">
+            <h3>3. Draft Protocol Gap Checker</h3>
+            <p>Paste or upload a synthetic/draft protocol to spot missing standard eligibility themes compared with comparable active studies.</p>
+          </article>
+          <article class="card">
+            <h3>4. Traceable Q&amp;A</h3>
+            <p>Retrieve direct evidence snippets with <code>[NCT...]</code> citations in zero-cost deterministic mode, or optionally connect local Ollama / free-tier LLMs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="section section-alt">
+      <div class="container">
+        <h2>How It Works</h2>
+        <div class="steps-grid">
+          <div class="step">
+            <span class="step-num">01</span>
+            <h3>Search</h3>
+            <p>Enter a therapeutic area, intervention, and phase to load live benchmark studies.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <h3>Compare</h3>
+            <p>Inspect side-by-side inclusion/exclusion criteria, endpoints, and enrollment distributions.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <h3>Verify &amp; Export</h3>
+            <p>Check draft protocols against benchmarks and export cited Markdown or CSV reports.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="technology" class="section">
+      <div class="container">
+        <h2>Open-Source &amp; Responsible Architecture</h2>
+        <div class="card-grid two-col">
+          <div class="card">
+            <h3>Lean Open-Source Core</h3>
+            <p>Built with Python, Streamlit, Pandas, and the public ClinicalTrials.gov REST API v2. Designed to run locally at zero infrastructure cost with optional local Ollama or free-tier LLM integration.</p>
+          </div>
+          <div class="card">
+            <h3>Traceability &amp; Human Oversight</h3>
+            <p>Every insight links back to official ClinicalTrials.gov <code>NCT</code> records. CriteriaLens keeps domain experts in the loop and never replaces clinical, medical, or regulatory judgment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container narrow">
+        <h2>About CriteriaLens.com</h2>
+        <p>
+          CriteriaLens.com is an independent, solo-founder healthcare AI venture focused on practical,
+          transparent research-support software for clinical operations and life-sciences teams.
+          Our MVP is currently in active public prototype development.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container narrow contact-box">
+        <h2>Contact</h2>
+        <p>Interested in testing the prototype, collaborating, or sharing clinical workflow feedback?</p>
+        <p class="contact-email">Email: <a href="mailto:founder@criterialens.com">founder@criterialens.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        <strong>CriteriaLens.com</strong> — Early-stage research-support software.
+        For informational and protocol benchmarking use only; not intended for medical diagnosis,
+        patient eligibility decisions, or regulatory submissions.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
