@@ -33,7 +33,7 @@ st.set_page_config(
 
 st.title("🧬 CriteriaLens.com — Clinical Trial Protocol Intelligence")
 st.caption(
-    "100% Open-Source MVP powered by public ClinicalTrials.gov v2 data. "
+    "Powered by public ClinicalTrials.gov v2 data. "
     "Research-support tool only — not medical or regulatory advice."
 )
 
